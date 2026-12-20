@@ -1,6 +1,6 @@
 # k-ui-binding
 
-K1217 · 数据双向绑定 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1217 · 数据双向绑定 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 数据双向绑定同步与防环路控制器，按同步方向与只读保护更新模型或视图并阻断重入循环。
 
@@ -11,7 +11,7 @@ K1217 · 数据双向绑定 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ui_binding;`：
 
 ```sh
-k add kense-labs/k-ui-binding --version "^0.1.0"
+k add kense-labs/k-ui-binding --version "^0.1.1"
 k lock
 k audit
 ```
