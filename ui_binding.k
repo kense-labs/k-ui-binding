@@ -1,7 +1,7 @@
 namespace ui_binding;
 
 import std;
-import .internal.core;
+import .internal.ui_binding_core;
 
 struct BindingCell {
     model_val:  i64  = 0,
@@ -27,7 +27,7 @@ fn binding_diagnostic(rc: i64) -> const u8[:] {
 
 // dir: 0=model_to_view, 1=view_to_model
 fn bind_value(cell: BindingCell&, dir: i64, incoming: i64, depth: i64) -> BindResult {
-    if !core::is_valid_dir(dir) || depth < 0 {
+    if !ui_binding_core::is_valid_dir(dir) || depth < 0 {
         return BindResult { ok: false, rc: 1, .. };
     }
     if depth >= 4 {
