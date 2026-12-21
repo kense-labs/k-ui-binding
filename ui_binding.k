@@ -17,7 +17,7 @@ struct BindResult {
     synced_val: i64  = 0,
 }
 
-fn binding_diagnostic(rc: i64) -> const u8[:] {
+inline fn binding_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_binding_direction"; }
     if rc == 2 { return "readonly_model_rejected"; }
@@ -26,7 +26,7 @@ fn binding_diagnostic(rc: i64) -> const u8[:] {
 }
 
 // dir: 0=model_to_view, 1=view_to_model
-fn bind_value(cell: BindingCell&, dir: i64, incoming: i64, depth: i64) -> BindResult {
+inline fn bind_value(cell: BindingCell&, dir: i64, incoming: i64, depth: i64) -> BindResult {
     if !ui_binding_core::is_valid_dir(dir) || depth < 0 {
         return BindResult { ok: false, rc: 1, .. };
     }
